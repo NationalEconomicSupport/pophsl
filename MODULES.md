@@ -79,10 +79,9 @@ When changing `index.html` or `styles.css`, regenerate `hsl-ticket-single.html` 
 - JS: button click handler near the bottom of `index.html`
 - CSS variable: `--zone-color`
 - Storage key: `hsl-zone-color` in `localStorage`, used to restore the last selected color on reopen.
-- Current colors in button order: blue (`#357fca`), cyan (`#02b8e5`, target3), magenta (`#dc0451`, target4), purple (`#8c4798`), red (`#d84a3f`), orange (`#f36a25`), green (`#30a95a`), lime (`#66be1e`, target6), bright yellow (`#fed200`, target5), and yellow (`#e8b72e`).
-- Palette pattern: vivid, medium-lightness ticket colors sampled from reference screenshots. Warm colors are more densely represented; lime fills the former yellow-to-green gap.
-- If balanced hue coverage becomes a goal, the largest remaining gaps are teal/turquoise between green and cyan, indigo/violet between blue and purple, and optionally pink/fuchsia between purple and magenta. Neutral gray, black, brown, and white are intentionally absent and should only be added when a ticket reference requires them.
-- The color controls use responsive `28px`–`34px` circles with a `3px` horizontal gap so all ten colors remain on one row at common iPhone widths.
+- Current colors follow the hue wheel in button order: blue (`#357fca`), indigo (`#3f49cf`), blue violet (`#743ecc`), purple (`#8c4798`), pink (`#e147c7`), rose (`#e10e89`), magenta (`#dc0451`, target4), red (`#d84a3f`), orange (`#f36a25`), yellow (`#e8b72e`), bright yellow (`#fed200`, target5), lime (`#66be1e`, target6), green (`#30a95a`), teal green (`#21ba82`), blue green (`#18bfb3`), and cyan (`#02b8e5`, target3).
+- Palette pattern: vivid, medium-lightness ticket colors. The sixteen colors now cover the full hue wheel without a major hue gap; neutral, muted, pastel, brown, black, gray, and white variants remain intentionally absent until a ticket reference requires them.
+- The color controls use responsive `28px`–`34px` circles in an `8 × 2` grid so all sixteen colors form two balanced rows at common iPhone widths.
 - Orange color migration: old saved `#eb6e34` values are mapped to `#f36a25` on reopen.
 
 ### Bottom Navigation
