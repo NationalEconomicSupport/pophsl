@@ -8,10 +8,10 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="HSL" />
-    <link rel="manifest" href="./manifest.webmanifest?v=21" />
+    <link rel="manifest" href="./manifest.webmanifest?v=22" />
     <link rel="icon" href="./assets/icons/hsl-icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./assets/icons/hsl-icon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=21" />
+    <link rel="stylesheet" href="./styles.css?v=22" />
   </head>
   <body>
     <div class="app-shell">
@@ -124,6 +124,7 @@
             <button type="button" class="color-button red" data-zone-color="#d84a3f" aria-label="Red background"></button>
             <button type="button" class="color-button orange" data-zone-color="#f36a25" aria-label="Orange background"></button>
             <button type="button" class="color-button green" data-zone-color="#30a95a" aria-label="Green background"></button>
+            <button type="button" class="color-button lime" data-zone-color="#66be1e" aria-label="Lime background"></button>
             <button type="button" class="color-button bright-yellow" data-zone-color="#fed200" aria-label="Bright yellow background"></button>
             <button type="button" class="color-button yellow" data-zone-color="#e8b72e" aria-label="Yellow background"></button>
           </div>
@@ -252,7 +253,7 @@
 
       if ("serviceWorker" in navigator && location.protocol !== "file:") {
         window.addEventListener("load", () => {
-          navigator.serviceWorker.register("./service-worker.js?v=21", { updateViaCache: "none" }).then((registration) => {
+          navigator.serviceWorker.register("./service-worker.js?v=22", { updateViaCache: "none" }).then((registration) => {
             registration.update();
           });
         });

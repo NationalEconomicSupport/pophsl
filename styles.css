@@ -430,13 +430,14 @@ button {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px clamp(6px, 2vw, 10px);
+  gap: 12px 3px;
   margin: 0 0 96px;
 }
 
 .color-button {
-  width: 34px;
-  height: 34px;
+  width: clamp(28px, 7.6vw, 34px);
+  height: clamp(28px, 7.6vw, 34px);
+  flex: 0 0 auto;
   border: 3px solid #fff;
   border-radius: 50%;
   background: #357fca;
@@ -465,6 +466,10 @@ button {
 
 .color-button.green {
   background: #30a95a;
+}
+
+.color-button.lime {
+  background: #66be1e;
 }
 
 .color-button.bright-yellow {

@@ -79,7 +79,10 @@ When changing `index.html` or `styles.css`, regenerate `hsl-ticket-single.html` 
 - JS: button click handler near the bottom of `index.html`
 - CSS variable: `--zone-color`
 - Storage key: `hsl-zone-color` in `localStorage`, used to restore the last selected color on reopen.
-- Current colors: blue, cyan (`#02b8e5`, sampled from `assets/reference/design-target3.png`), magenta (`#dc0451`, sampled from `assets/reference/design-target4.png`), purple (`#8c4798`, sampled from the July 2026 purple reference screenshot), red, orange (`#f36a25`, brighter/saturated sample from the target ticket image), green, bright yellow (`#fed200`, sampled from `assets/reference/design-target5.jpg`), yellow.
+- Current colors in button order: blue (`#357fca`), cyan (`#02b8e5`, target3), magenta (`#dc0451`, target4), purple (`#8c4798`), red (`#d84a3f`), orange (`#f36a25`), green (`#30a95a`), lime (`#66be1e`, target6), bright yellow (`#fed200`, target5), and yellow (`#e8b72e`).
+- Palette pattern: vivid, medium-lightness ticket colors sampled from reference screenshots. Warm colors are more densely represented; lime fills the former yellow-to-green gap.
+- If balanced hue coverage becomes a goal, the largest remaining gaps are teal/turquoise between green and cyan, indigo/violet between blue and purple, and optionally pink/fuchsia between purple and magenta. Neutral gray, black, brown, and white are intentionally absent and should only be added when a ticket reference requires them.
+- The color controls use responsive `28px`–`34px` circles with a `3px` horizontal gap so all ten colors remain on one row at common iPhone widths.
 - Orange color migration: old saved `#eb6e34` values are mapped to `#f36a25` on reopen.
 
 ### Bottom Navigation
