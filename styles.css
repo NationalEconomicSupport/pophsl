@@ -428,9 +428,9 @@ button {
 
 .color-controls {
   display: grid;
-  grid-template-columns: repeat(8, clamp(28px, 7.6vw, 34px));
+  grid-template-columns: repeat(10, clamp(28px, 7.2vw, 34px));
   justify-content: center;
-  gap: 12px 5px;
+  gap: 12px 4px;
   margin: 0 0 96px;
 }
 
@@ -464,12 +464,20 @@ button {
   background: #3f49cf;
 }
 
+.color-button.soft-blue {
+  background: #909ef3;
+}
+
 .color-button.blue-violet {
   background: #743ecc;
 }
 
 .color-button.pink {
   background: #e147c7;
+}
+
+.color-button.soft-pink {
+  background: #f390d0;
 }
 
 .color-button.rose {
@@ -492,12 +500,20 @@ button {
   background: #30a95a;
 }
 
+.color-button.soft-green {
+  background: #90f3b3;
+}
+
 .color-button.lime {
   background: #66be1e;
 }
 
 .color-button.bright-yellow {
   background: #fed200;
+}
+
+.color-button.soft-yellow {
+  background: #f3e490;
 }
 
 .color-button.yellow {

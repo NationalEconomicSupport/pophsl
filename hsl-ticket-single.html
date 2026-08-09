@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="HSL" />
-    <link rel="manifest" href="./manifest.webmanifest?v=23" />
+    <link rel="manifest" href="./manifest.webmanifest?v=24" />
     <link rel="icon" href="./assets/icons/hsl-icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./assets/icons/hsl-icon.svg" />
     <style>
@@ -442,9 +442,9 @@ button {
 
 .color-controls {
   display: grid;
-  grid-template-columns: repeat(8, clamp(28px, 7.6vw, 34px));
+  grid-template-columns: repeat(10, clamp(28px, 7.2vw, 34px));
   justify-content: center;
-  gap: 12px 5px;
+  gap: 12px 4px;
   margin: 0 0 96px;
 }
 
@@ -478,12 +478,20 @@ button {
   background: #3f49cf;
 }
 
+.color-button.soft-blue {
+  background: #909ef3;
+}
+
 .color-button.blue-violet {
   background: #743ecc;
 }
 
 .color-button.pink {
   background: #e147c7;
+}
+
+.color-button.soft-pink {
+  background: #f390d0;
 }
 
 .color-button.rose {
@@ -506,12 +514,20 @@ button {
   background: #30a95a;
 }
 
+.color-button.soft-green {
+  background: #90f3b3;
+}
+
 .color-button.lime {
   background: #66be1e;
 }
 
 .color-button.bright-yellow {
   background: #fed200;
+}
+
+.color-button.soft-yellow {
+  background: #f3e490;
 }
 
 .color-button.yellow {
@@ -698,18 +714,22 @@ button {
           <a class="purchase-history" href="#" aria-label="Open purchase history">Purchase history ›</a>
           <div class="color-controls" aria-label="Zone background color">
             <button type="button" class="color-button is-selected" data-zone-color="#357fca" aria-label="Blue background"></button>
+            <button type="button" class="color-button soft-blue" data-zone-color="#909ef3" aria-label="Soft blue background"></button>
             <button type="button" class="color-button indigo" data-zone-color="#3f49cf" aria-label="Indigo background"></button>
             <button type="button" class="color-button blue-violet" data-zone-color="#743ecc" aria-label="Blue violet background"></button>
             <button type="button" class="color-button purple" data-zone-color="#8c4798" aria-label="Purple background"></button>
             <button type="button" class="color-button pink" data-zone-color="#e147c7" aria-label="Pink background"></button>
+            <button type="button" class="color-button soft-pink" data-zone-color="#f390d0" aria-label="Soft pink background"></button>
             <button type="button" class="color-button rose" data-zone-color="#e10e89" aria-label="Rose background"></button>
             <button type="button" class="color-button magenta" data-zone-color="#dc0451" aria-label="Magenta background"></button>
             <button type="button" class="color-button red" data-zone-color="#d84a3f" aria-label="Red background"></button>
             <button type="button" class="color-button orange" data-zone-color="#f36a25" aria-label="Orange background"></button>
             <button type="button" class="color-button yellow" data-zone-color="#e8b72e" aria-label="Yellow background"></button>
             <button type="button" class="color-button bright-yellow" data-zone-color="#fed200" aria-label="Bright yellow background"></button>
+            <button type="button" class="color-button soft-yellow" data-zone-color="#f3e490" aria-label="Soft yellow background"></button>
             <button type="button" class="color-button lime" data-zone-color="#66be1e" aria-label="Lime background"></button>
             <button type="button" class="color-button green" data-zone-color="#30a95a" aria-label="Green background"></button>
+            <button type="button" class="color-button soft-green" data-zone-color="#90f3b3" aria-label="Soft green background"></button>
             <button type="button" class="color-button teal-green" data-zone-color="#21ba82" aria-label="Teal green background"></button>
             <button type="button" class="color-button blue-green" data-zone-color="#18bfb3" aria-label="Blue green background"></button>
             <button type="button" class="color-button cyan" data-zone-color="#02b8e5" aria-label="Cyan background"></button>
@@ -839,7 +859,7 @@ button {
 
       if ("serviceWorker" in navigator && location.protocol !== "file:") {
         window.addEventListener("load", () => {
-          navigator.serviceWorker.register("./service-worker.js?v=23", { updateViaCache: "none" }).then((registration) => {
+          navigator.serviceWorker.register("./service-worker.js?v=24", { updateViaCache: "none" }).then((registration) => {
             registration.update();
           });
         });
