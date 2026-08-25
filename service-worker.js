@@ -1,9 +1,9 @@
-const CACHE_NAME = "hsl-ticket-v28";
+const CACHE_NAME = "hsl-ticket-v29";
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=28",
-  "./manifest.webmanifest?v=28",
+  "./styles.css?v=29",
+  "./manifest.webmanifest?v=29",
   "./assets/icons/hsl-icon.svg"
 ];
 

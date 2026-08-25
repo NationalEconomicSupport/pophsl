@@ -76,7 +76,7 @@ When changing `index.html` or `styles.css`, regenerate `hsl-ticket-single.html` 
 - Current pattern ellipse size: `rx=7.5`, `ry=12`.
 - Design target: each ellipse's inner tip should meet the matching octagon vertex smoothly. If `ry` changes, move each ellipse center along the center-to-vertex direction by the same `ry` distance.
 - Performance target: animate the outer `.zone-pattern` SVG transform, not inner SVG groups, so mobile browsers can composite the rotating layer with less repaint work.
-- Zone letters `AB`: fixed inline SVG outlines in both `index.html` and `hsl-ticket-single.html`. The outlines preserve the approved rounded shape at a fixed width of `96px` and height of `51px`, so iPhone and Mac render the same shapes without system-font substitution. A `0.75px` same-color rounded stroke gives the letters a visual weight of about `750`; keep SVG overflow visible so the added stroke is not clipped. The `Zones` label is `14px`, regular weight, and separated from the letters by `10px`.
+- Zone letters `ABC`: fixed inline SVG outlines in both `index.html` and `hsl-ticket-single.html`. The outlines preserve the approved rounded shape at a fixed width of `150px` and height of `51px`, so iPhone and Mac render the same shapes without system-font substitution. A `0.75px` same-color rounded stroke gives the letters a visual weight of about `750`; keep SVG overflow visible so the added stroke is not clipped. The `Zones` label is `14px`, regular weight, and separated from the letters by `10px`.
 - Current zone module: `121px` high with a `42% / 58%` color-to-copy split. The copy column uses `21px` top padding and a `10px` label gap to match the lower vertical placement in `target_new.JPG`.
 
 ### Zone Color Controls
@@ -112,7 +112,7 @@ Important weights:
 - `SEASON TICKET`: `900`.
 - `- Auto-renewing sav...`: regular, `400`.
 - Validity values and `Adult`: `800`.
-- `AB`: fixed SVG outlines with a `0.75px` same-color stroke.
+- `ABC`: fixed SVG outlines with a `0.75px` same-color stroke.
 - Bottom nav labels: `900`.
 
 The reference screenshot appears to use an iOS-style rounded sans. Browser rendering may not be pixel-identical to the native HSL app, but this stack is the closest system-font approximation for iPhone/Safari.
