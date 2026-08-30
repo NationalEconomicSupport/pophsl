@@ -8,10 +8,10 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="HSL" />
-    <link rel="manifest" href="./manifest.webmanifest?v=30" />
+    <link rel="manifest" href="./manifest.webmanifest?v=31" />
     <link rel="icon" href="./assets/icons/hsl-icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./assets/icons/hsl-icon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=30" />
+    <link rel="stylesheet" href="./styles.css?v=31" />
   </head>
   <body>
     <div class="app-shell">
@@ -263,7 +263,7 @@
 
       if ("serviceWorker" in navigator && location.protocol !== "file:") {
         window.addEventListener("load", () => {
-          navigator.serviceWorker.register("./service-worker.js?v=30", { updateViaCache: "none" }).then((registration) => {
+          navigator.serviceWorker.register("./service-worker.js?v=31", { updateViaCache: "none" }).then((registration) => {
             registration.update();
           });
         });
