@@ -8,7 +8,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="HSL" />
-    <link rel="manifest" href="./manifest.webmanifest?v=31" />
+    <link rel="manifest" href="./manifest.webmanifest?v=32" />
     <link rel="icon" href="./assets/icons/hsl-icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./assets/icons/hsl-icon.svg" />
     <style>
@@ -238,7 +238,7 @@ button {
 }
 
 .ticket-title strong {
-  font-weight: 900;
+  font-weight: 400;
 }
 
 .ticket-title .title-rest {
@@ -276,6 +276,7 @@ button {
   display: flex;
   align-items: center;
   gap: 8px;
+  font-weight: 400;
 }
 
 .status-value span {
@@ -354,13 +355,13 @@ button {
   justify-content: center;
   padding-top: 21px;
   overflow: hidden;
-  background: rgba(249, 249, 251, 0.985);
+  background: rgba(249, 249, 251, 0.97);
 }
 
 .zone-letters {
   position: relative;
   z-index: 1;
-  width: 150px;
+  width: 138px;
   height: 51px;
   display: block;
   flex: 0 0 auto;
@@ -837,7 +838,7 @@ button {
 
       if ("serviceWorker" in navigator && location.protocol !== "file:") {
         window.addEventListener("load", () => {
-          navigator.serviceWorker.register("./service-worker.js?v=31", { updateViaCache: "none" }).then((registration) => {
+          navigator.serviceWorker.register("./service-worker.js?v=32", { updateViaCache: "none" }).then((registration) => {
             registration.update();
           });
         });

@@ -224,7 +224,7 @@ button {
 }
 
 .ticket-title strong {
-  font-weight: 900;
+  font-weight: 400;
 }
 
 .ticket-title .title-rest {
@@ -262,6 +262,7 @@ button {
   display: flex;
   align-items: center;
   gap: 8px;
+  font-weight: 400;
 }
 
 .status-value span {
@@ -340,13 +341,13 @@ button {
   justify-content: center;
   padding-top: 21px;
   overflow: hidden;
-  background: rgba(249, 249, 251, 0.985);
+  background: rgba(249, 249, 251, 0.97);
 }
 
 .zone-letters {
   position: relative;
   z-index: 1;
-  width: 150px;
+  width: 138px;
   height: 51px;
   display: block;
   flex: 0 0 auto;

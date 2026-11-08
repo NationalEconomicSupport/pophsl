@@ -4,6 +4,8 @@ This project is a static HSL ticket screen/PWA. The page is intentionally split 
 
 The current layout reference is `assets/reference/target_new.JPG` (945 x 2048). The web page intentionally omits the iPhone status bar, following the earlier project requirement; all measurements below use the app content beneath that bar as the reference area.
 
+The 2026-11-08 reference and feedback refine the zone-letter size, right overlay transparency, and title/status font weights without changing the layout or animation speed.
+
 ## Entry Files
 
 - `index.html`: Main deployable page for GitHub Pages/PWA.
@@ -57,26 +59,26 @@ When changing `index.html` or `styles.css`, regenerate `hsl-ticket-single.html` 
 
 - HTML: `.ticket-title`
 - CSS: `.ticket-title`, `.ticket-title strong`, `.title-rest`
-- Design intent: only `SEASON TICKET` is bold; `- Auto-renewing sav...` is regular weight.
+- Design intent: both `SEASON TICKET` and `- Auto-renewing sav...` use regular weight (`400`).
 
 ### Validity Details
 
 - HTML: `.details-row`, `.label`, `.value`, `.status-value`, `.customer`
 - CSS: matching class names.
-- Design intent: gray labels, strong values, green status dot.
+- Design intent: gray labels, regular `Until further notice` (`400`), bold `Adult` (`800`), green status dot.
 
 ### Zone Card
 
 - HTML: `.zone-card`, `.zone-pattern`, `.zone-color-panel`, `.zone-copy`, `.zone-letters`, `.zone-label`
 - CSS: `.zone-card`, `.zone-pattern`, `.zone-copy`
 - Left and right sections are a single shared background color; right side has a semi-transparent gray overlay.
-- Current right overlay: `rgba(249, 249, 251, 0.985)`.
+- Current right overlay: `rgba(249, 249, 251, 0.97)` (97% opaque, 3% transparent).
 - Current pattern speed: `5s` per rotation.
 - Current pattern stroke: pure white, `17px`.
 - Current pattern ellipse size: `rx=7.5`, `ry=12`.
 - Design target: each ellipse's inner tip should meet the matching octagon vertex smoothly. If `ry` changes, move each ellipse center along the center-to-vertex direction by the same `ry` distance.
 - Performance target: animate the outer `.zone-pattern` SVG transform, not inner SVG groups, so mobile browsers can composite the rotating layer with less repaint work.
-- Zone letters `ABC`: fixed inline SVG outlines in both `index.html` and `hsl-ticket-single.html`. The outlines preserve the approved rounded shape at a fixed width of `150px` and height of `51px`, so iPhone and Mac render the same shapes without system-font substitution. A `0.75px` same-color rounded stroke gives the letters a visual weight of about `750`; keep SVG overflow visible so the added stroke is not clipped. The `Zones` label is `14px`, regular weight, and separated from the letters by `10px`.
+- Zone letters `ABC`: fixed inline SVG outlines in both `index.html` and `hsl-ticket-single.html`. The outlines preserve the approved rounded shape in a fixed `138px` by `51px` layout box. The SVG scales proportionally to about `47px` visible height, 8% smaller than the previous version; the unchanged layout height keeps `Zones` in place. iPhone and Mac render the same shapes without system-font substitution. A `0.75px` same-color rounded stroke gives the letters a visual weight of about `750`; keep SVG overflow visible so the added stroke is not clipped. The `Zones` label is `14px`, regular weight, and separated from the SVG box by `10px`.
 - Current zone module: `121px` high with a `42% / 58%` color-to-copy split. The copy column uses `21px` top padding and a `10px` label gap to match the lower vertical placement in `target_new.JPG`.
 
 ### Zone Color Controls
@@ -109,9 +111,10 @@ Important weights:
 - Tabs: bold, `700`.
 - Ticket number prefix: `900`; remaining digits regular.
 - Subscription text: `900`.
-- `SEASON TICKET`: `900`.
+- `SEASON TICKET`: regular, `400`.
 - `- Auto-renewing sav...`: regular, `400`.
-- Validity values and `Adult`: `800`.
+- `Until further notice`: regular, `400`.
+- `Adult`: `800`.
 - `ABC`: fixed SVG outlines with a `0.75px` same-color stroke.
 - Bottom nav labels: `900`.
 
