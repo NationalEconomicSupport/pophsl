@@ -1,10 +1,12 @@
-const CACHE_NAME = "hsl-ticket-v32";
+const CACHE_NAME = "hsl-ticket-v33";
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=32",
-  "./manifest.webmanifest?v=32",
-  "./assets/icons/hsl-icon.svg"
+  "./styles.css?v=33",
+  "./manifest.webmanifest?v=33",
+  "./assets/icons/apple-touch-icon.png",
+  "./assets/icons/hsl-192.png",
+  "./assets/icons/hsl-512.png"
 ];
 
 self.addEventListener("install", (event) => {

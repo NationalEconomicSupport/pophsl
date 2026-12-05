@@ -14,7 +14,14 @@ The 2026-11-08 reference and feedback refine the zone-letter size, right overlay
 - `manifest.webmanifest`: App name, icon, display mode, and install metadata.
 - `service-worker.js`: PWA cache. Bump `CACHE_NAME` whenever visible files change.
 
-When changing `index.html` or `styles.css`, regenerate `hsl-ticket-single.html` so the one-file version stays current.
+The installed shortcut uses the blue and white artwork shown in the [HSL App Store listing](https://apps.apple.com/fi/app/hsl/id1340229182), with the shortcut label `HSL Demo` to distinguish the mockup. Use an opaque 180px PNG for Apple's touch icon and 192px/512px PNGs for the manifest.
+
+## Release Checklist
+
+1. For every site change, update the cache and asset versions as described below, then run `node scripts/sync-single.mjs` to build `hsl-ticket-single.html` from the main HTML and CSS.
+2. Before pushing, run `node scripts/sync-single.mjs --check` and test the changed behavior. Commit both editions together; do not stage unrelated local files.
+3. Publish to `NationalEconomicSupport/pophsl` on `main`. In this workspace that remote is `fhsl` (`git push fhsl main`); `origin` points to the old repository. In another clone, check the remote URL before pushing.
+4. Wait for the GitHub Pages deployment of that commit, then check the [live homepage](https://nationaleconomicsupport.github.io/pophsl/), the [single-file edition](https://nationaleconomicsupport.github.io/pophsl/hsl-ticket-single.html) and any changed assets.
 
 ## Visual Modules
 
